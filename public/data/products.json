@@ -1,0 +1,349 @@
+[
+  {
+    "id": "sourdough-classic",
+    "name": "Classic Sourdough Loaf",
+    "category": "Breads",
+    "price": 550,
+    "description": "Our signature naturally leavened sourdough with a blistered golden crust and an open, tangy crumb. Slow-fermented for 24 hours with our starter from Jhamsikhel.",
+    "image": "https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=800&q=80",
+    "images": [
+      "https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=800&q=80",
+      "https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=800&q=80",
+      "https://images.unsplash.com/photo-1586444248902-2f64eddc13df?auto=format&fit=crop&w=800&q=80"
+    ],
+    "stock": 18,
+    "featured": true,
+    "tags": ["bestseller", "handmade", "24h ferment"]
+  },
+  {
+    "id": "baguette-parisienne",
+    "name": "Parisian Baguette",
+    "category": "Breads",
+    "price": 220,
+    "description": "Crackling crust, airy interior — baked every morning in our stone deck oven. Perfect with butter, local cheese, or as the base of a great sandwich.",
+    "image": "https://images.unsplash.com/photo-1568471173242-461f0a730452?auto=format&fit=crop&w=800&q=80",
+    "images": [
+      "https://images.unsplash.com/photo-1568471173242-461f0a730452?auto=format&fit=crop&w=800&q=80",
+      "https://images.unsplash.com/photo-1603379016822-e6d5e2770ece?auto=format&fit=crop&w=800&q=80"
+    ],
+    "stock": 32,
+    "featured": false,
+    "tags": ["daily", "crusty"]
+  },
+  {
+    "id": "multigrain-seed",
+    "name": "Multigrain Seed Loaf",
+    "category": "Breads",
+    "price": 650,
+    "description": "A hearty loaf packed with sunflower, flax, sesame and pumpkin seeds on a whole-grain base. Nourishing, nutty, and toasts beautifully with a spread of honey.",
+    "image": "https://images.unsplash.com/photo-1586444248902-2f64eddc13df?auto=format&fit=crop&w=800&q=80",
+    "images": [
+      "https://images.unsplash.com/photo-1586444248902-2f64eddc13df?auto=format&fit=crop&w=800&q=80",
+      "https://images.unsplash.com/photo-1549931319-a545dcf3bc73?auto=format&fit=crop&w=800&q=80"
+    ],
+    "stock": 4,
+    "featured": false,
+    "tags": ["wholegrain", "seeded"]
+  },
+  {
+    "id": "brioche-loaf",
+    "name": "Golden Brioche",
+    "category": "Breads",
+    "price": 750,
+    "description": "Rich, buttery brioche with a feather-light crumb and deep golden crust. Enriched with free-range eggs and cultured butter.",
+    "image": "https://images.unsplash.com/photo-1608198093002-ad4e005484ec?auto=format&fit=crop&w=800&q=80",
+    "images": [
+      "https://images.unsplash.com/photo-1608198093002-ad4e005484ec?auto=format&fit=crop&w=800&q=80"
+    ],
+    "stock": 12,
+    "featured": true,
+    "tags": ["buttery", "enriched"]
+  },
+  {
+    "id": "focaccia-rosemary",
+    "name": "Rosemary Focaccia",
+    "category": "Breads",
+    "price": 480,
+    "description": "Pillowy Ligurian-style focaccia drizzled with cold-pressed olive oil, flaky Himalayan salt and fresh rosemary from our rooftop garden.",
+    "image": "https://images.unsplash.com/photo-1586444248890-a2f94229b58a?auto=format&fit=crop&w=800&q=80",
+    "images": [
+      "https://images.unsplash.com/photo-1586444248890-a2f94229b58a?auto=format&fit=crop&w=800&q=80"
+    ],
+    "stock": 2,
+    "featured": false,
+    "tags": ["italian", "olive oil"]
+  },
+
+  {
+    "id": "chocolate-truffle-cake",
+    "name": "Dark Chocolate Truffle Cake",
+    "category": "Cakes",
+    "price": 3200,
+    "description": "Three layers of Belgian dark chocolate sponge enrobed in silky ganache. Made to order — 48 hours notice. Serves 8–10.",
+    "image": "https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=800&q=80",
+    "images": [
+      "https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=800&q=80",
+      "https://images.unsplash.com/photo-1557925923-cd4648e211a0?auto=format&fit=crop&w=800&q=80"
+    ],
+    "stock": 6,
+    "featured": true,
+    "tags": ["signature", "celebration"]
+  },
+  {
+    "id": "strawberry-shortcake",
+    "name": "Strawberry Shortcake",
+    "category": "Cakes",
+    "price": 2800,
+    "description": "Delicate vanilla sponge layered with fresh Dhulikhel strawberries and chantilly cream. Crowned with a spiral of ripe berries.",
+    "image": "https://images.unsplash.com/photo-1565958011703-44f9829ba187?auto=format&fit=crop&w=800&q=80",
+    "images": [
+      "https://images.unsplash.com/photo-1565958011703-44f9829ba187?auto=format&fit=crop&w=800&q=80"
+    ],
+    "stock": 5,
+    "featured": true,
+    "tags": ["seasonal fruit", "classic"]
+  },
+  {
+    "id": "carrot-cake",
+    "name": "Spiced Carrot Cake",
+    "category": "Cakes",
+    "price": 2400,
+    "description": "Moist carrot cake studded with walnuts and warming spices, finished with tangy cream cheese frosting and candied carrot ribbons.",
+    "image": "https://images.unsplash.com/photo-1621303837174-89787a7d4729?auto=format&fit=crop&w=800&q=80",
+    "images": [
+      "https://images.unsplash.com/photo-1621303837174-89787a7d4729?auto=format&fit=crop&w=800&q=80"
+    ],
+    "stock": 3,
+    "featured": false,
+    "tags": ["spiced", "cream cheese"]
+  },
+  {
+    "id": "red-velvet-cupcakes",
+    "name": "Red Velvet Cupcakes (Box of 6)",
+    "category": "Cakes",
+    "price": 1200,
+    "description": "Classic red velvet with a cocoa whisper and a cloud of cream cheese frosting. Six cupcakes per box — perfect for small celebrations.",
+    "image": "https://images.unsplash.com/photo-1426869981800-95ebf51ce900?auto=format&fit=crop&w=800&q=80",
+    "images": [
+      "https://images.unsplash.com/photo-1426869981800-95ebf51ce900?auto=format&fit=crop&w=800&q=80"
+    ],
+    "stock": 14,
+    "featured": false,
+    "tags": ["cupcakes", "party"]
+  },
+
+  {
+    "id": "butter-croissant",
+    "name": "Butter Croissant",
+    "category": "Pastries",
+    "price": 160,
+    "description": "Hand-laminated over three days with imported cultured butter. Crisp, flaky shards giving way to a honeycomb interior.",
+    "image": "https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=800&q=80",
+    "images": [
+      "https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=800&q=80",
+      "https://images.unsplash.com/photo-1623334044303-241021148842?auto=format&fit=crop&w=800&q=80"
+    ],
+    "stock": 45,
+    "featured": true,
+    "tags": ["bestseller", "laminated"]
+  },
+  {
+    "id": "pain-au-chocolat",
+    "name": "Pain au Chocolat",
+    "category": "Pastries",
+    "price": 180,
+    "description": "Buttery laminated pastry wrapped around two batons of 70% dark chocolate. Warm them briefly before serving for pure bliss.",
+    "image": "https://images.unsplash.com/photo-1623334044303-241021148842?auto=format&fit=crop&w=800&q=80",
+    "images": [
+      "https://images.unsplash.com/photo-1623334044303-241021148842?auto=format&fit=crop&w=800&q=80"
+    ],
+    "stock": 28,
+    "featured": false,
+    "tags": ["chocolate", "french"]
+  },
+  {
+    "id": "cinnamon-roll",
+    "name": "Honey Cinnamon Roll",
+    "category": "Pastries",
+    "price": 220,
+    "description": "Swirled pillow of soft enriched dough packed with cinnamon-sugar and wild Chitwan honey, finished with a thin vanilla glaze.",
+    "image": "https://images.unsplash.com/photo-1509365465985-25d11c17e812?auto=format&fit=crop&w=800&q=80",
+    "images": [
+      "https://images.unsplash.com/photo-1509365465985-25d11c17e812?auto=format&fit=crop&w=800&q=80"
+    ],
+    "stock": 22,
+    "featured": true,
+    "tags": ["signature", "cozy"]
+  },
+  {
+    "id": "almond-danish",
+    "name": "Almond Danish",
+    "category": "Pastries",
+    "price": 200,
+    "description": "Flaky laminated dough filled with house-made frangipane and topped with toasted sliced almonds and a dusting of powdered sugar.",
+    "image": "https://images.unsplash.com/photo-1509365390695-33aee754301f?auto=format&fit=crop&w=800&q=80",
+    "images": [
+      "https://images.unsplash.com/photo-1509365390695-33aee754301f?auto=format&fit=crop&w=800&q=80"
+    ],
+    "stock": 8,
+    "featured": false,
+    "tags": ["nutty"]
+  },
+  {
+    "id": "pear-galette",
+    "name": "Rustic Pear Galette",
+    "category": "Pastries",
+    "price": 850,
+    "description": "Free-form buttery tart with poached Mustang pears, a kiss of cardamom and local honey glaze. Imperfectly beautiful, perfectly flaky.",
+    "image": "https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&fit=crop&w=800&q=80",
+    "images": [
+      "https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&fit=crop&w=800&q=80"
+    ],
+    "stock": 0,
+    "featured": false,
+    "tags": ["seasonal", "rustic"]
+  },
+
+  {
+    "id": "chocolate-chip-cookie",
+    "name": "Brown Butter Chocolate Chip",
+    "category": "Cookies",
+    "price": 120,
+    "description": "Crisp edges, fudgy center, deeply caramelized from nutty brown butter and pockets of 60% chocolate. Sprinkled with flaky salt.",
+    "image": "https://images.unsplash.com/photo-1499636136210-6f4ee915583e?auto=format&fit=crop&w=800&q=80",
+    "images": [
+      "https://images.unsplash.com/photo-1499636136210-6f4ee915583e?auto=format&fit=crop&w=800&q=80"
+    ],
+    "stock": 60,
+    "featured": true,
+    "tags": ["bestseller", "classic"]
+  },
+  {
+    "id": "oatmeal-raisin",
+    "name": "Oatmeal Raisin",
+    "category": "Cookies",
+    "price": 110,
+    "description": "Chewy, cinnamon-spiked oatmeal cookies studded with plump rum-soaked raisins. Old-school comfort in a bite.",
+    "image": "https://images.unsplash.com/photo-1568051243851-f9b136146e97?auto=format&fit=crop&w=800&q=80",
+    "images": [
+      "https://images.unsplash.com/photo-1568051243851-f9b136146e97?auto=format&fit=crop&w=800&q=80"
+    ],
+    "stock": 18,
+    "featured": false,
+    "tags": ["chewy"]
+  },
+  {
+    "id": "pistachio-macaron",
+    "name": "Pistachio Macarons (Box of 6)",
+    "category": "Cookies",
+    "price": 1450,
+    "description": "Delicate pistachio shells sandwiching a silky pistachio-white-chocolate ganache. Box of six. Made fresh to order.",
+    "image": "https://images.unsplash.com/photo-1569864358642-9d1684040f43?auto=format&fit=crop&w=800&q=80",
+    "images": [
+      "https://images.unsplash.com/photo-1569864358642-9d1684040f43?auto=format&fit=crop&w=800&q=80"
+    ],
+    "stock": 7,
+    "featured": false,
+    "tags": ["elegant", "gift"]
+  },
+  {
+    "id": "shortbread-butter",
+    "name": "Scottish Shortbread Tin",
+    "category": "Cookies",
+    "price": 580,
+    "description": "Three ingredients, perfect proportions. Rich cultured butter, soft flour, a whisper of sugar — pressed and baked to a sandy crumble. Gift tin of 12.",
+    "image": "https://images.unsplash.com/photo-1607920592519-bab2a4e0b4cc?auto=format&fit=crop&w=800&q=80",
+    "images": [
+      "https://images.unsplash.com/photo-1607920592519-bab2a4e0b4cc?auto=format&fit=crop&w=800&q=80"
+    ],
+    "stock": 1,
+    "featured": false,
+    "tags": ["traditional", "gift"]
+  },
+
+  {
+    "id": "glazed-donut",
+    "name": "Classic Glazed Donut",
+    "category": "Donuts",
+    "price": 110,
+    "description": "Yeast-raised donut dipped in our light vanilla sugar glaze. Crisp on the outside, impossibly pillowy inside.",
+    "image": "https://images.unsplash.com/photo-1551024506-0bccd828d307?auto=format&fit=crop&w=800&q=80",
+    "images": [
+      "https://images.unsplash.com/photo-1551024506-0bccd828d307?auto=format&fit=crop&w=800&q=80"
+    ],
+    "stock": 36,
+    "featured": true,
+    "tags": ["bestseller", "glazed"]
+  },
+  {
+    "id": "boston-cream-donut",
+    "name": "Boston Cream Donut",
+    "category": "Donuts",
+    "price": 150,
+    "description": "Filled with vanilla bean custard and crowned with a thick dark-chocolate ganache. A diner classic, elevated.",
+    "image": "https://images.unsplash.com/photo-1527515637462-cff94eecc1ac?auto=format&fit=crop&w=800&q=80",
+    "images": [
+      "https://images.unsplash.com/photo-1527515637462-cff94eecc1ac?auto=format&fit=crop&w=800&q=80"
+    ],
+    "stock": 15,
+    "featured": false,
+    "tags": ["filled"]
+  },
+  {
+    "id": "maple-bacon-donut",
+    "name": "Maple Bacon Donut",
+    "category": "Donuts",
+    "price": 180,
+    "description": "Fluffy glazed donut with real maple glaze and a crown of candied smoked bacon. Sweet, salty, unforgettable — weekends only.",
+    "image": "https://images.unsplash.com/photo-1578849278619-e73505e9610f?auto=format&fit=crop&w=800&q=80",
+    "images": [
+      "https://images.unsplash.com/photo-1578849278619-e73505e9610f?auto=format&fit=crop&w=800&q=80"
+    ],
+    "stock": 3,
+    "featured": true,
+    "tags": ["sweet & savory", "limited"]
+  },
+
+  {
+    "id": "pumpkin-spice-loaf",
+    "name": "Pumpkin Spice Loaf",
+    "category": "Seasonal",
+    "price": 1100,
+    "description": "Autumn in a loaf — roasted pumpkin, warm spices, and a brown-sugar streusel crown. Moist, fragrant and nostalgic. Served during Dashain–Tihar.",
+    "image": "https://images.unsplash.com/photo-1571115177098-24ec42ed204d?auto=format&fit=crop&w=800&q=80",
+    "images": [
+      "https://images.unsplash.com/photo-1571115177098-24ec42ed204d?auto=format&fit=crop&w=800&q=80"
+    ],
+    "stock": 9,
+    "featured": false,
+    "tags": ["autumn", "spiced"]
+  },
+  {
+    "id": "hot-cross-buns",
+    "name": "Hot Cross Buns (Pack of 6)",
+    "category": "Seasonal",
+    "price": 950,
+    "description": "Soft spiced buns dotted with currants and candied orange peel, finished with our traditional flour-paste cross. Only during spring.",
+    "image": "https://images.unsplash.com/photo-1555951015-6da899b5c2cd?auto=format&fit=crop&w=800&q=80",
+    "images": [
+      "https://images.unsplash.com/photo-1555951015-6da899b5c2cd?auto=format&fit=crop&w=800&q=80"
+    ],
+    "stock": 11,
+    "featured": true,
+    "tags": ["limited", "spring"]
+  },
+  {
+    "id": "gingerbread-house",
+    "name": "Gingerbread House",
+    "category": "Seasonal",
+    "price": 3800,
+    "description": "Hand-decorated showpiece with royal icing snow, gumdrop gardens and sugar-glass windows. Only during the winter holiday season.",
+    "image": "https://images.unsplash.com/photo-1481391319762-47dff72954d9?auto=format&fit=crop&w=800&q=80",
+    "images": [
+      "https://images.unsplash.com/photo-1481391319762-47dff72954d9?auto=format&fit=crop&w=800&q=80"
+    ],
+    "stock": 2,
+    "featured": false,
+    "tags": ["holiday", "showstopper"]
+  }
+]
